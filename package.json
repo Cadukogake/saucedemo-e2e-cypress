@@ -1,0 +1,13 @@
+{
+  "name": "saucedemo-e2e-cypress",
+  "version": "1.0.0",
+  "description": "E2E tests for SauceDemo using Cypress",
+  "scripts": {
+    "open": "cypress open",
+    "run": "cypress run",
+    "run:headed": "cypress run --headed"
+  },
+  "devDependencies": {
+    "cypress": "^13.17.0"
+  }
+}
